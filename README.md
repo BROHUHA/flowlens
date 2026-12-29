@@ -17,6 +17,22 @@ FlowLens is a behavioral web analytics and session anomaly detection platform bu
 
 ---
 
+## Screenshots
+
+### Home Hub
+![FlowLens Home Hub](docs/screenshots/flowlens-home-hub.png)
+
+### User Journey Graph
+![FlowLens User Journey Graph](docs/screenshots/flowlens-user-journey.png)
+
+### Master Navigation Graph
+![FlowLens Master Navigation Graph](docs/screenshots/flowlens-master-graph.png)
+
+### ML Anomaly Detection
+![FlowLens ML Anomaly Detection](docs/screenshots/flowlens-anomalies.png)
+
+---
+
 ## Quick Start (Windows / PowerShell)
 
 1. **Start PostgreSQL 16** (native or Docker):
